@@ -1,7 +1,7 @@
 {
-  "versionCode": 24,
-  "versionName": "0.24",
-  "url": "https://obonspot.github.io/appli/obonspot-0.24.apk",
-  "notes": "Carte : toucher une bulle ouvre bien le lieu.",
-  "taille": 77015020
+  "versionCode": 26,
+  "versionName": "0.26",
+  "url": "https://obonspot.github.io/appli/obonspot-0.26.apk",
+  "notes": "Choisissez votre zone en haut de l'accueil : autour de moi, Sens et alentours, ou une autre ville.",
+  "taille": 77031404
 }
