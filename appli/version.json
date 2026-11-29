@@ -1,7 +1,7 @@
 {
-  "versionCode": 22,
-  "versionName": "0.22",
-  "url": "https://obonspot.github.io/appli/obonspot-0.22.apk",
-  "notes": "Nouvelles bulles sur la carte : icône de la catégorie et pastille jaune pour les offres.",
+  "versionCode": 24,
+  "versionName": "0.24",
+  "url": "https://obonspot.github.io/appli/obonspot-0.24.apk",
+  "notes": "Carte : toucher une bulle ouvre bien le lieu.",
   "taille": 77015020
 }
