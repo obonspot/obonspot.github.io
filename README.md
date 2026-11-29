@@ -1,6 +1,5 @@
 # obonspot.github.io
 
-Site public d'obonspot.
+Outil de gestion des lieux d'obonspot, réservé aux admins : https://obonspot.github.io
 
-- `/` : page d'accueil (provisoire).
-- `/gestion/` : outil de gestion des lieux, réservé aux admins. **Fichiers générés** : ne pas modifier ici, le code source est dans le dépôt privé `Manakil-studio/obonspot` (dossier `admin/`), puis `npm run build`.
+**Fichiers générés : ne pas modifier ici.** Le code source est dans le dépôt privé `Manakil-studio/obonspot` (dossier `admin/`). Pour mettre à jour : `npm run build` dans `admin/`, puis copier le contenu de `admin/dist/` ici.
