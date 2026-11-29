@@ -1,7 +1,7 @@
 {
-  "versionCode": 26,
-  "versionName": "0.26",
-  "url": "https://obonspot.github.io/appli/obonspot-0.26.apk",
-  "notes": "Choisissez votre zone en haut de l'accueil : autour de moi, Sens et alentours, ou une autre ville.",
-  "taille": 77031404
+  "versionCode": 35,
+  "versionName": "0.35",
+  "url": "https://obonspot.github.io/appli/obonspot-0.35.apk",
+  "notes": "Nouveau look sombre, accueil avec vidéos, recherche avec filtres, Ma liste et événements.",
+  "taille": 77136660
 }
