@@ -1,7 +1,7 @@
 {
-  "versionCode": 36,
-  "versionName": "0.36",
-  "url": "https://obonspot.github.io/appli/obonspot-0.36.apk",
-  "notes": "Nouveau look sombre, accueil avec vidéos, recherche avec filtres, Ma liste et événements. Corrige le message « Pas de connexion » de la 0.35.",
-  "taille": 77136664
+  "versionCode": 37,
+  "versionName": "0.37",
+  "url": "https://obonspot.github.io/appli/obonspot-0.37.apk",
+  "notes": "Nouvelles pastilles de catégories, qui restent en haut quand on fait défiler.",
+  "taille": 77136660
 }
