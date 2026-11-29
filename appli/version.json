@@ -1,7 +1,7 @@
 {
-  "versionCode": 20,
-  "versionName": "0.20",
-  "url": "https://obonspot.github.io/appli/obonspot-0.20.apk",
-  "notes": "Première version avec mise à jour automatique : accueil, fiches, vidéos, réductions, onglet Offres, lieux proches et carte Explorer.",
-  "taille": 76998636
+  "versionCode": 22,
+  "versionName": "0.22",
+  "url": "https://obonspot.github.io/appli/obonspot-0.22.apk",
+  "notes": "Nouvelles bulles sur la carte : icône de la catégorie et pastille jaune pour les offres.",
+  "taille": 77015020
 }
