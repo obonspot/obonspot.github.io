@@ -1,7 +1,7 @@
 {
-  "versionCode": 48,
-  "versionName": "0.48",
-  "url": "https://obonspot.github.io/appli/obonspot-0.48.apk",
-  "notes": "Tirez vers le bas pour rafraîchir et voir les nouveautés.",
-  "taille": 77115467
+  "versionCode": 50,
+  "versionName": "0.50",
+  "url": "https://obonspot.github.io/appli/obonspot-0.50.apk",
+  "notes": "Appli plus légère à télécharger (43 Mo au lieu de 73).",
+  "taille": 45165209
 }
