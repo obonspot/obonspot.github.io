@@ -1,7 +1,7 @@
 {
-  "versionCode": 63,
-  "versionName": "0.63",
-  "url": "https://obonspot.github.io/appli/obonspot-0.63.apk",
-  "notes": "Nouveau design : tickets d'offres, fiche, réduction",
-  "taille": 45197977
+  "versionCode": 65,
+  "versionName": "0.65",
+  "url": "https://github.com/obonspot/obonspot.github.io/releases/download/android-0.65/obonspot-0.65.apk",
+  "notes": "Première publication depuis GitHub : rien ne change dans l'appli",
+  "taille": 44607897
 }
