@@ -1,7 +1,7 @@
 {
-  "versionCode": 95,
-  "versionName": "0.95",
-  "url": "https://github.com/obonspot/obonspot.github.io/releases/download/android-0.95/obonspot-0.95.apk",
-  "notes": "Les fiches s'ouvrent en rideau rond",
+  "versionCode": 96,
+  "versionName": "0.96",
+  "url": "https://github.com/obonspot/obonspot.github.io/releases/download/android-0.96/obonspot-0.96.apk",
+  "notes": "Accueil : une petite phrase à côté de chaque catégorie",
   "taille": 44806562
 }
