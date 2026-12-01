@@ -1,7 +1,7 @@
 {
-  "versionCode": 89,
-  "versionName": "0.89",
-  "url": "https://github.com/obonspot/obonspot.github.io/releases/download/android-0.89/obonspot-0.89.apk",
-  "notes": "Ouverture des fiches plus fluide : la photo de la vignette devient celle de la fiche",
+  "versionCode": 91,
+  "versionName": "0.91",
+  "url": "https://github.com/obonspot/obonspot.github.io/releases/download/android-0.91/obonspot-0.91.apk",
+  "notes": "Animations plus douces à l'ouverture des fiches",
   "taille": 44806562
 }
