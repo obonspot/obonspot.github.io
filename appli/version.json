@@ -1,7 +1,7 @@
 {
-  "versionCode": 93,
-  "versionName": "0.93",
-  "url": "https://github.com/obonspot/obonspot.github.io/releases/download/android-0.93/obonspot-0.93.apk",
-  "notes": "Le logo de La Télé de l'Yonne aussi sur la carte « À la une »",
+  "versionCode": 95,
+  "versionName": "0.95",
+  "url": "https://github.com/obonspot/obonspot.github.io/releases/download/android-0.95/obonspot-0.95.apk",
+  "notes": "Les fiches s'ouvrent en rideau rond",
   "taille": 44806562
 }
