@@ -1,7 +1,7 @@
 {
-  "versionCode": 87,
-  "versionName": "0.87",
-  "url": "https://github.com/obonspot/obonspot.github.io/releases/download/android-0.87/obonspot-0.87.apk",
-  "notes": "Touchez une vignette : elle s'agrandit pour devenir la fiche du lieu",
-  "taille": 44806558
+  "versionCode": 89,
+  "versionName": "0.89",
+  "url": "https://github.com/obonspot/obonspot.github.io/releases/download/android-0.89/obonspot-0.89.apk",
+  "notes": "Ouverture des fiches plus fluide : la photo de la vignette devient celle de la fiche",
+  "taille": 44806562
 }
