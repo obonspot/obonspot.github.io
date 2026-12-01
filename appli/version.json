@@ -1,7 +1,7 @@
 {
-  "versionCode": 79,
-  "versionName": "0.79",
-  "url": "https://github.com/obonspot/obonspot.github.io/releases/download/android-0.79/obonspot-0.79.apk",
-  "notes": "Nouvel écran de lancement animé avec le logo et le slogan.",
+  "versionCode": 83,
+  "versionName": "0.83",
+  "url": "https://github.com/obonspot/obonspot.github.io/releases/download/android-0.83/obonspot-0.83.apk",
+  "notes": "Bouton Partager sur les fiches.",
   "taille": 44802711
 }
