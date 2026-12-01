@@ -1,7 +1,7 @@
 {
-  "versionCode": 77,
-  "versionName": "0.77",
-  "url": "https://github.com/obonspot/obonspot.github.io/releases/download/android-0.77/obonspot-0.77.apk",
-  "notes": "Onglet Offres en tickets, carte à la nouvelle police.",
-  "taille": 44771163
+  "versionCode": 79,
+  "versionName": "0.79",
+  "url": "https://github.com/obonspot/obonspot.github.io/releases/download/android-0.79/obonspot-0.79.apk",
+  "notes": "Nouvel écran de lancement animé avec le logo et le slogan.",
+  "taille": 44802711
 }
