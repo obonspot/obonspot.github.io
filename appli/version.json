@@ -1,7 +1,7 @@
 {
-  "versionCode": 72,
-  "versionName": "0.72",
-  "url": "https://github.com/obonspot/obonspot.github.io/releases/download/android-0.72/obonspot-0.72.apk",
-  "notes": "Offres à certaines heures (happy hour), La Télé de l'Yonne partenaire officiel, nouveaux lieux.",
-  "taille": 44641566
+  "versionCode": 75,
+  "versionName": "0.75",
+  "url": "https://github.com/obonspot/obonspot.github.io/releases/download/android-0.75/obonspot-0.75.apk",
+  "notes": "Nouvelle direction artistique : police plus lisible, vignettes plus grandes, fiches repensées.",
+  "taille": 44771163
 }
