@@ -1,7 +1,7 @@
 {
-  "versionCode": 96,
-  "versionName": "0.96",
-  "url": "https://github.com/obonspot/obonspot.github.io/releases/download/android-0.96/obonspot-0.96.apk",
-  "notes": "Accueil : une petite phrase à côté de chaque catégorie",
+  "versionCode": 98,
+  "versionName": "0.98",
+  "url": "https://github.com/obonspot/obonspot.github.io/releases/download/android-0.98/obonspot-0.98.apk",
+  "notes": "En-têtes de catégories bien alignés sur l’accueil : le nom, la petite phrase et « Tout voir » sur la même ligne, « Tout voir » toujours à droite.",
   "taille": 44806562
 }
