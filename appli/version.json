@@ -1,7 +1,7 @@
 {
-  "versionCode": 85,
-  "versionName": "0.85",
-  "url": "https://github.com/obonspot/obonspot.github.io/releases/download/android-0.85/obonspot-0.85.apk",
-  "notes": "Le logo de La Télé de l'Yonne sur les vignettes des lieux filmés",
-  "taille": 44806562
+  "versionCode": 87,
+  "versionName": "0.87",
+  "url": "https://github.com/obonspot/obonspot.github.io/releases/download/android-0.87/obonspot-0.87.apk",
+  "notes": "Touchez une vignette : elle s'agrandit pour devenir la fiche du lieu",
+  "taille": 44806558
 }
