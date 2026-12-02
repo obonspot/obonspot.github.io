@@ -1,7 +1,7 @@
 {
-  "versionCode": 104,
-  "versionName": "0.104",
-  "url": "https://github.com/obonspot/obonspot.github.io/releases/download/android-0.104/obonspot-0.104.apk",
-  "notes": "Les lieux qui acceptent les chiens : une petite patte sur la vignette, et la fiche le confirme.",
-  "taille": 44806558
+  "versionCode": 112,
+  "versionName": "0.112",
+  "url": "https://github.com/obonspot/obonspot.github.io/releases/download/android-0.112/obonspot-0.112.apk",
+  "notes": "Sortir à plusieurs : sur la fiche d'un lieu, créez un groupe ou rejoignez-en un, et organisez-vous dans son tchat. Un pseudo suffit.",
+  "taille": 44904862
 }
