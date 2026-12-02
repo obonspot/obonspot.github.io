@@ -1,7 +1,7 @@
 {
-  "versionCode": 98,
-  "versionName": "0.98",
-  "url": "https://github.com/obonspot/obonspot.github.io/releases/download/android-0.98/obonspot-0.98.apk",
-  "notes": "En-têtes de catégories bien alignés sur l’accueil : le nom, la petite phrase et « Tout voir » sur la même ligne, « Tout voir » toujours à droite.",
-  "taille": 44806562
+  "versionCode": 104,
+  "versionName": "0.104",
+  "url": "https://github.com/obonspot/obonspot.github.io/releases/download/android-0.104/obonspot-0.104.apk",
+  "notes": "Les lieux qui acceptent les chiens : une petite patte sur la vignette, et la fiche le confirme.",
+  "taille": 44806558
 }
