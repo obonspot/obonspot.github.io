@@ -1,7 +1,7 @@
 {
-  "versionCode": 116,
-  "versionName": "0.116",
-  "url": "https://github.com/obonspot/obonspot.github.io/releases/download/android-0.116/obonspot-0.116.apk",
-  "notes": "Les mises à jour sont de nouveau proposées depuis que le site a déménagé sur obonspot.fr.",
-  "taille": 44904862
+  "versionCode": 134,
+  "versionName": "0.134",
+  "url": "https://github.com/obonspot/obonspot.github.io/releases/download/android-0.134/obonspot-0.134.apk",
+  "notes": "Un mode clair : l'appli suit le mode clair ou sombre de votre téléphone. Pour choisir vous-même, touchez le soleil ou la lune en haut de l'écran.",
+  "taille": 44906010
 }
