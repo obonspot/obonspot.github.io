@@ -1,7 +1,7 @@
 {
-  "versionCode": 134,
-  "versionName": "0.134",
-  "url": "https://github.com/obonspot/obonspot.github.io/releases/download/android-0.134/obonspot-0.134.apk",
-  "notes": "Un mode clair : l'appli suit le mode clair ou sombre de votre téléphone. Pour choisir vous-même, touchez le soleil ou la lune en haut de l'écran.",
-  "taille": 44906010
+  "versionCode": 136,
+  "versionName": "0.136",
+  "url": "https://github.com/obonspot/obonspot.github.io/releases/download/android-0.136/obonspot-0.136.apk",
+  "notes": "Un plus joli choix d'apparence : touchez le soleil ou la lune, le rond s'agrandit et vous montre les modes Automatique, Clair et Sombre en miniature.",
+  "taille": 44922394
 }
