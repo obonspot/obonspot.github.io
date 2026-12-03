@@ -5,6 +5,15 @@
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="theme-color" content="#141210" />
+    <!-- Mode clair ou sombre (#138) : choisi avant l'affichage, pour éviter un éclair de la mauvaise couleur. Même calcul que dans src/etat.ts. -->
+    <script>
+      try {
+        var a = localStorage.getItem('apparence')
+        var clair = a === 'clair' || (a !== 'sombre' && matchMedia('(prefers-color-scheme: light)').matches)
+        document.documentElement.dataset.theme = clair ? 'clair' : 'sombre'
+        if (clair) document.querySelector('meta[name="theme-color"]').content = '#fff8f1'
+      } catch (e) {}
+    </script>
     <meta name="apple-mobile-web-app-title" content="obonspot" />
     <title>obonspot · Prochainement disponible</title>
     <meta name="description" content="obonspot, les bons endroits où sortir : prochainement disponible sur le site, sur iPhone et sur Android." />
@@ -15,8 +24,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&display=swap" />
-    <script type="module" crossorigin src="/assets/index-BJTL76Pv.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-d8i1RmJZ.css">
+    <script type="module" crossorigin src="/assets/index-JEpmdIDw.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-Crp6fF0p.css">
   </head>
   <body>
     <div id="root"></div>
