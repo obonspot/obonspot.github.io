@@ -1,7 +1,7 @@
 {
-  "versionCode": 140,
-  "versionName": "0.140",
-  "url": "https://github.com/obonspot/obonspot.github.io/releases/download/android-0.140/obonspot-0.140.apk",
-  "notes": "Un spot à chaque changement d'onglet : le nouvel écran se dévoile dans un rond qui part de votre doigt.",
-  "taille": 44922394
+  "versionCode": 144,
+  "versionName": "0.144",
+  "url": "https://github.com/obonspot/obonspot.github.io/releases/download/android-0.144/obonspot-0.144.apk",
+  "notes": "Une carte plus belle : rues bien visibles, rivière en bleu, parcs en vert, et le nom de chaque lieu sous sa bulle. La pastille d'une offre n'est plus coupée en haut de sa bulle.",
+  "taille": 44929829
 }
